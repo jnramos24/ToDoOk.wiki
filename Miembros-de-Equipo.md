@@ -14,7 +14,7 @@
 - email: dani_bj1@hotmail.com  
 - Github: https://github.com/DaniBarrios22
 
-*Gabriela Aguilera
+*Gabriela Aguilera*
 - Comisión 2 
 - email: gaby_ag@live.com.ar
 - github.com/gaby720981
@@ -39,4 +39,4 @@
 - email: nelsonvilte@gmail.com
 - https://github.com/nelsonvilte
 
-*Diego
+*Diego*
