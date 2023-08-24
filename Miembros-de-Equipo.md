@@ -1,8 +1,8 @@
-# Proyecto Final
+## Proyecto Final
 
    Proyecto anterior :CapacIT (Grupo n°62 - año 2022)
 
-# Miembros de equipo (año 2023)
+## Miembros de equipo (año 2023)
 *Jorge Nicolás Ramos*
 - Comisión 2 
 - email: jnicolas.ramos10@gmail.com
