@@ -34,7 +34,7 @@
 - email: martinbruscke77@gmail.com
 - https://github.com/brumar77
 
-* Nelson
+**Nelson Federico Vilte**
 - Comisión 2
 - email: nelsonvilte@gmail.com
 - https://github.com/nelsonvilte
