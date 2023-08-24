@@ -35,6 +35,8 @@
 - https://github.com/brumar77
 
 *Nelson
-
+- Comisión 2
+- email: nelsonvilte@gmail.com
+- https://github.com/nelsonvilte
 
 *Diego
