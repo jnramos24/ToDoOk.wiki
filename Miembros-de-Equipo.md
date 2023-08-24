@@ -1,4 +1,4 @@
-# Proyecto Final : 
+# Proyecto Final
 
    Proyecto anterior :CapacIT (Grupo n°62 - año 2022)
 
