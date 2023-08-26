@@ -12,4 +12,4 @@ falta completar
 
 ...
 
-# Meet 1 :  Sábado 26/08/2023, 11 am.
+# Meet 2 :  Sábado 26/08/2023, 11 am.
