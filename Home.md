@@ -1,6 +1,6 @@
 # -----Nombre del Proyecto-----
 (Proyecto Integrador - ISPC)
-
+Aplicación Móvil para organización, ToDo
 
 
 
