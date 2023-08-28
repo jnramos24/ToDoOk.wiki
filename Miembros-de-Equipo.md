@@ -38,7 +38,7 @@
 - email: nelsonvilte@gmail.com
 - https://github.com/nelsonvilte
 
-*Diego Dumont
+*Diego Dumont*
 - Comisión 2
 - email: diegoscardu@gmail.com
 -  https://github.com/DiegOscar77
