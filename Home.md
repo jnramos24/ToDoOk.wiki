@@ -1,4 +1,4 @@
-# -----To DO en ORDEN-----
+# -----To DO Ok-----
 (Proyecto Integrador - ISPC)
 Aplicación Móvil para organización de tareas, To-Do App
 
