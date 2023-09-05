@@ -19,3 +19,6 @@ Se propuso una lista de Ideas de Proyecto, que se listan a continuación:
 # Meet 2 :  Sábado 26/08/2023, 11 am.
 
 Nos reunimos a través de Meet y decidimos el proyecto a desarrollar que será la App de tareas ToDo. Comenzamos a idear las funcionalidades y requerimientos. Buscamos información de referencia.
+
+
+# Meet 3 :  Sábado /09/2023, 11 am.
