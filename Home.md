@@ -1,8 +1,7 @@
 # -----Nombre del Proyecto-----
 (Proyecto Integrador - ISPC)
-Aplicación Móvil para organización, ToDo
-
-
+Aplicación Móvil para organización de tareas, To-Do App
+ - [Documento IEEE-830 - Aplicación Móvil](https://docs.google.com/document/d/1wAR8qzHm4lCdK70zxG5YKTfGjhGqeXxh/edit?usp=sharing&ouid=114284910080442983436&rtpof=true&sd=true)
 
 ## Construido con 🛠️
 JAVA  -  Android Studio
