@@ -1,5 +1,6 @@
 # -----To DO Ok-----
-(Proyecto Integrador - ISPC)
+Proyecto Integrador - ISPC
+
 Aplicación Móvil para organización de tareas, To-Do App
 
 ## Descripción del proyecto
