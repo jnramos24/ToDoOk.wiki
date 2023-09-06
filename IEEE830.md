@@ -1,6 +1,7 @@
 Especificación de requisitos de software
 
 Proyecto:   “ToDo Ok” 
+
              Aplicación móvil gestor de tareas
 
 
