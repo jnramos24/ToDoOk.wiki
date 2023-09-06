@@ -1,4 +1,4 @@
-## Proyecto Final   ToDo OK
+## Proyecto Final   Aplicación Móvil :  "ToDo Ok"
 
    Proyecto anterior :CapacIT (Grupo n°62 - año 2022)
 
