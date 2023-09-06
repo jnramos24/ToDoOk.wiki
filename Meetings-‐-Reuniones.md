@@ -20,16 +20,29 @@ Se propuso una lista de Ideas de Proyecto, que se listan a continuación:
 
 # Meet 2 :  Sábado 26/08/2023, 11 am.
 
-Nos reunimos a través de Meet y decidimos el proyecto a desarrollar que será la App de  gestión de tareas: "ToDo Ok".
-Comenzamos a idear las funcionalidades y requerimientos. 
-Buscamos información de referencia.
+Nos reunimos a través de Meet y se trató lo siguiente:
+
+  - Definir el proyecto a realizar
+  - Decidir sobre material/tutoriales a ver/estudiar sobre : android, figma, xml, java.
+  - Decidir agregar como funcionalidad detalle de tarea y timer podoro.
+  - Ir haciendo votación para definir los equipos de front y back para el desarrollo del proyecto.
+  - Para preparar el Documento IEEE830, Se coordina creación de documento en Drive, tal lo solicitado en Sprint 0 en el que todos los integrantes tengan permiso de edición, así se registra el historial de versiones y participación.
+  - Se reparten tareas para crear con UML, diagrama de clases, diagrama entidad relacion, diagrama de casos de uso.
+  - Se plantea buscar en diferentes apps similares diseños que podamos replicar.
+  - Se van listando requerimientos y funcionalidades pensadas para la aplicación  
 
 
+# Meet 3 : Del  28/08/2023  al  06/092023
 
-# Meet 3 : semana del 28/08/2023 al 06/092023
+Durante la semana del 28/08/2023 al 06/092023 se mantuvo diálogo constante entre todos los miembos de equipo a través de grupo de WhatsApp.
 
-Durante la semana del 28/08/2023 al 06/092023 se mantuvo diálogo constante entre todos los miembos a través de grupo de WhatsApp
-Se hizo consulta en Foro para tener aprobación de la aplicación a trabajar y se comenzó a editar la documentación según lo requerido en Sprint 0.
+- Se hizo consulta en Foro para tener aprobación de la aplicación a trabajar y se comenzó a editar la documentación según lo requerido en Sprint 0.
+- Se definió avanzar con el proyecto de Aplicación para gestión de tareas: "ToDo Ok"
+- Se avanzó en la edición del Documento IEEE830 compartido con Drive. En un primer momento se lo trabajó desde Lik, luego se lo hizo compartiendo a los miesmbros específicamente para que quedara el registro de participación de todos.
+- Se continuó completando Wiki
+- Se fueron cargando las ISSUES y milestones en GitHub
+- Se creó el Project, se lo configuró para colaboración de todos los miembros. (https://github.com/users/jnramos24/projects/2)
+- Se fueron cargando las US en Projec
 
 
 # Meet 4 :  Sábado /09/2023, 11 am.
