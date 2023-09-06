@@ -26,7 +26,8 @@ Buscamos información de referencia.
 
 
 
-# Meet 3 : 
+# Meet 3 : semana del 28/08/2023 al 06/092023
+
 Durante la semana del 28/08/2023 al 06/092023 se mantuvo diálogo constante entre todos los miembos a través de grupo de WhatsApp
 Se hizo consulta en Foro para tener aprobación de la aplicación a trabajar y se comenzó a editar la documentación según lo requerido en Sprint 0.
 
