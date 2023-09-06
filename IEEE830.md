@@ -1,8 +1,9 @@
 Especificación de requisitos de software
 
-Proyecto:   “ToDo Ok” 
+Proyecto: 
 
-             Aplicación móvil gestor de tareas
+     “ToDo Ok” 
+      Aplicación móvil gestor de tareas
 
 
     # Link
