@@ -46,4 +46,9 @@ Durante la semana del 28/08/2023 al 06/092023 se mantuvo diálogo constante entr
 - Se fueron cargando las US en Projec
 
 
-# Meet 4 :  Sábado /09/2023, 11 am.
+# Meet 4 :  Sábado 09/09/2023, 11 am.
+
+# Meet 5 :  Sábado 16/09/2023, 11 am.
+
+# Meet 6 :  Sábado 23/09/2023, 11 am.
+
