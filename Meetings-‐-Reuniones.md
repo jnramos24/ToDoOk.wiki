@@ -49,12 +49,19 @@ Durante la semana del 28/08/2023 al 06/092023 se mantuvo diálogo constante entr
 # Meet 4 :  Sábado 09/09/2023, 11 am.
  
 
-# Meet 5 :  Sábado 16/09/2023, 11 am.
+# Meet 5 :  Sábado 16/09/2023, 11 am. a través de Discord
+
+ - Se hace lectura general de lo solicitado en Sprint 1, y se va listando lo que aún tenemos pendiente de realizar
 
 
 # Meet 6 :  Sábado 23/09/2023, 10 am.  a través de Discord
 
  - Se hace lectura general de lo solicitado en Sprint 1, y se va listando lo que aún tenemos pendiente de realizar
- - Se analiza un diseño de app para presentar la navegabilidad de app 
+ - Se contruye y analiza el diseño de app para presentar la navegabilidad de app 
+ - Se reparten las activity a realizar, una cada miembro: Login, Register, Dashboard, Profile, Contact, SetPassword, Pomodoro
+ - Se define el scrpt de BD, el que se va a subir a Github
+ - Se revisan los diagramas ya creados y se define la realización de los pendientes
+ - Se va a subir proyecto a Github para clonar y luego ir agregando cada miembro su commit con cada Activity
+ 
 
 
