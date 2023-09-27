@@ -12,6 +12,8 @@ Se plantea la siguiente estructura de tabla en código Marckdown para realizar e
 
 # Otros casos de prueba más
 
+| ID | Objetivo | Prioridad | Trazabilidad | Precondiciones | Entradas | Resultados Esperados | Resultados Reales |
+|----|----------|-----------|--------------|----------------|----------|-----------------------|-------------------|
 | CP4  | Ingresar a la App sin datos de entrada. Validar Login  | 4     | 1.Dejar los campos  Username y Password vacios, sin valor.<br>2.Presionar botón Log In | Estar registrado en la app     |   Username y Password sin valor |  Visualizar un mensaje que detalle que los campos deben tener valor. | ResultadoReal4     | 
 | CP5  | Ingresar a la App sólo con usuario. Validar Login  | 5     | 1.Completar el campo Username y dejar el campo Password sin valor.<br>2.Presionar botón Log In | Estar registrado en la app     |   Username con valor y Password sin valor |  Visualizar un mensaje que detalle que el campo Password debe tener un valor. | ResultadoReal5     |
 | CP6  | Ingresar a la App sólo con contraseña. Validar Login  | 5     | 1.Completar el campo Password y dejar el campo Username sin valor.<br>2.Presionar botón Log In | Estar registrado en la app     |   Password con valor y Username sin valor |  Visualizar un mensaje que detalle que el campo Username debe tener un valor. | ResultadoReal6     | 
