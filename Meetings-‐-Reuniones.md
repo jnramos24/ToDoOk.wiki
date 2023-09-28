@@ -62,6 +62,13 @@ Durante la semana del 28/08/2023 al 06/092023 se mantuvo diálogo constante entr
  - Se define el scrpt de BD, el que se va a subir a Github
  - Se revisan los diagramas ya creados y se define la realización de los pendientes
  - Se va a subir proyecto a Github para clonar y luego ir agregando cada miembro su commit con cada Activity
+
+# Meet 7 :  Miércoles 27/09/2023, 15 pm.  a través de Discord
  
+ - Se define 
+ - Se revisan 
+ - Se va a 
+
+# Meet 8 :  Jueves 28/09/2023, 15 pm.  a través de Discord
 
 
