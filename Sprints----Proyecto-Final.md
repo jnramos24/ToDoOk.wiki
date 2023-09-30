@@ -19,10 +19,15 @@
 * Diseño de pantallas de Activity
 
 Se puede presentar maquetación en Figma y principalmente navegabilidad el Proyecto de Android Studio (paso previo sin funcionalidad). 
+
 Incluir una pantalla para contacto.
+
 Incorporar la navegabilidad de la aplicación completa
+
 Subirla al repo grupal, con GIT , en una branch por desarrollador para que cada uno tenga una copia. Luego crear una branch feature, para realizar nuestros cambios que no se encuentran aún en condiciones de incorporarse a la branch develop.
+
 La branch “MAIN” o “MASTER” es la que suele usarse para mantener las versiones estables (productivas) de nuestros proyectos. Listas para salir a producción (Aquí deben dejan las versiones al cierre del SPRINT).
+
 Pueden activar en GitHub la opción WIKI para reflejar avances individuales y de equipo.
 
  ## Sprint 2
