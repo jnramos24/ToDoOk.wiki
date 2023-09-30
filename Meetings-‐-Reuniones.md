@@ -65,10 +65,14 @@ Durante la semana del 28/08/2023 al 06/092023 se mantuvo diálogo constante entr
 
 # Meet 7 :  Miércoles 27/09/2023, 15 pm.  a través de Discord
  
- - Se define 
- - Se revisan 
- - Se va a 
+ - Se define ir haciendo push a Github cada miembro de la tarea asiganada. Crear Activity según distribución acordada en reunión pasada
+ - Se definen 3 etapas de trabajo para ir avanzando. Etapa 1: Crear Activity asiganada. Todos los miembros suben su activity, por turnos que vamos avisando a través de Whats App. Etapa 2: por turnos vamos haciendo las conexiones entre las Activitys. Etapa 3: Se va modificando el diseño de las Activitys por turnos.
+ 
+# Meet 8 :  Sábado 30/09/2023, 10 am.  a través de Discord
 
-# Meet 8 :  Jueves 28/09/2023, 15 pm.  a través de Discord
+ - Se hace lectura general de lo solicitado en Sprint 1, y se va listando lo que aún tenemos pendiente de realizar
+ - Se acuerda sobre idea de diseño de App
+
+
 
 
