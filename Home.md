@@ -8,6 +8,7 @@ Aplicación Móvil para organización de tareas, ToDo Ok
 
 ## Especificación de requisitos de software
  - [Documento IEEE-830 - Aplicación Móvil To DO Ok](https://docs.google.com/document/d/1wAR8qzHm4lCdK70zxG5YKTfGjhGqeXxh/edit?usp=sharing&ouid=114284910080442983436&rtpof=true&sd=true)
+ - [Diseño en Figma App ToDoOk ](https://www.figma.com/file/RoGpldi4F5mQyHkUdaHPF5/ToDoOkAPP?type=design&node-id=0-1&mode=design)
 
 ## Construido con 🛠️
 JAVA  -  Android Studio
