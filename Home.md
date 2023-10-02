@@ -15,7 +15,7 @@ JAVA  -  Android Studio
 ## Wiki 📖
 en nuestra [Wiki] () puede consultar:
 
-Meeting realizadas : https://github.com/jnramos24/Ispc_Project/wiki/Reuniones
+Meeting realizadas : https://github.com/jnramos24/ToDoOk/wiki/Meetings-%E2%80%90-Reuniones
 
 Detalle de Proyecto a realizar: https://github.com/jnramos24/Ispc_Project/wiki/Sprints----Proyecto-Final
 
