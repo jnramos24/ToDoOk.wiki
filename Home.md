@@ -14,16 +14,24 @@ Aplicación Móvil para organización de tareas, ToDo Ok
  - JAVA  
  - Android Studio
 
-## Wiki 📖
-En nuestra [Wiki](https://github.com/jnramos24/ToDoOk/wiki) puede consultar:
+## Detalle de Proyecto a realizar
+ - [Sprints Proyecto](https://github.com/jnramos24/Ispc_Project/wiki/Sprints----Proyecto-Final)
 
- - [Descripción del Proyecto](https://github.com/jnramos24/ToDoOk/wiki#descripci%C3%B3n-del-proyecto)
+## Maquetación 
 
- - [Detalle de Proyecto a realizar](https://github.com/jnramos24/Ispc_Project/wiki/Sprints----Proyecto-Final)
+ - [Maquetación en Figma App ToDoOk ](https://www.figma.com/file/RoGpldi4F5mQyHkUdaHPF5/ToDoOkAPP?type=design&node-id=0-1&mode=design)
 
- - [Diseño en Figma App ToDoOk ](https://www.figma.com/file/RoGpldi4F5mQyHkUdaHPF5/ToDoOkAPP?type=design&node-id=0-1&mode=design)
+## Testing 
+  Planificación de casos de prueba para la app a desarrollar en el proyecto:
+  - [Casos de pruenba](https://github.com/jnramos24/ToDoOk/wiki/Testing#casos-de-prueba)
 
- - [Meeting realizadas](https://github.com/jnramos24/ToDoOk/wiki/Meetings-‐-Reuniones)
+## Videos
+  Videos realizados para las evidencias de cada sprint
+  - [Ir a videos](https://github.com/jnramos24/ToDoOk/wiki/Videos)
+
+## Meetings 
+  - [Meeting realizadas](https://github.com/jnramos24/ToDoOk/wiki/Meetings-‐-Reuniones)
+
 
  
 
