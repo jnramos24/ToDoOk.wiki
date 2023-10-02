@@ -1,2 +1,2 @@
-Link a proyecto anterior desarrollado por el Grupo n° 62 en el año 2022.
+Toda la información del proyecto anterior desarrollado por el Grupo n° 62 en el año 2022.
  - [CapacIT](https://github.com/DaniBarrios22/Proyecto_Grupal-Ispc)
