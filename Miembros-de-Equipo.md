@@ -28,18 +28,9 @@
 - email:cacciamanibelen@gmail.com
 - https://github.com/Belucacciamani
 
-*Martin Conrado Bruscke*
-- Comisión 2
-- email: martinbruscke77@gmail.com
-- https://github.com/brumar77
-
 *Nelson Federico Vilte*
 - Comisión 2
 - email: nelsonvilte@gmail.com
 - https://github.com/nelsonvilte
 
-*Diego Dumont*
-- Comisión 2
-- email: diegoscardu@gmail.com
--  https://github.com/DiegOscar77
 
