@@ -35,10 +35,9 @@ Aplicación Móvil para organización de tareas, ToDo Ok
 
  
 
-## Autores ✒️
+## Miembros del equipo ✒️
 Estudiantes TSDWAD de ISPC
-
-Puede ver miembros de equipo en : https://github.com/jnramos24/Ispc_Project/wiki/Miembros-de-Equipo
+ - [Ver miembros de equipo](https://github.com/jnramos24/Ispc_Project/wiki/Miembros-de-Equipo)
 
 -----------------------------------------------------------------------------------
 
