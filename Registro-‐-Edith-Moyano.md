@@ -21,4 +21,4 @@
    
 
  # Sprint 2
-  Fecha Inicio = //2023 -  Fecha de Fin = //2023
+  Fecha Inicio = 01/10/2023 -  Fecha de Fin = 27/10/2023
