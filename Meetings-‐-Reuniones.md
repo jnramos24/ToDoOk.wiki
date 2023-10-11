@@ -73,6 +73,13 @@ Durante la semana del 28/08/2023 al 06/092023 se mantuvo diálogo constante entr
  - Se hace lectura general de lo solicitado en Sprint 1, y se va listando lo que aún tenemos pendiente de realizar
  - Se acuerda sobre idea de diseño de App
 
+# Meet 9 :  Sábado 06/10/2023, 10 am.  a través de Discord
+
+ - Se hace lectura general de lo solicitado en Sprint 2
+ - Se dividen las tareas entre los miembros de grupos, enfocados principalmente en leer material e ir probando CRUD necesarios para la App.
+ - Se busca y comparte material sobre autenticación en AndroidStudio, con Java. Se propone su lectura y pruebas para implementarlo en proyecto.
+ - Se acuerda revisar GitHub e ir actualizándolo entre todos los miembros de grupo.
+ - Se mantiene la comunicaciòn de grupo a través de WhastApp 
 
 
 
