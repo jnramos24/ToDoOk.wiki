@@ -82,4 +82,10 @@ Durante la semana del 28/08/2023 al 06/092023 se mantuvo diálogo constante entr
  - Se mantiene la comunicaciòn de grupo a través de WhastApp 
 
 
+# Meet 10 :  Miércoles 18/10/2023, 10 am.  a través de Meet
+
+ - Se hace lectura general de lo solicitado en Sprint 2, y se va listando lo que aún tenemos pendiente de realizar
+ - 
+ - 
+
 
