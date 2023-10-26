@@ -19,6 +19,8 @@
  * Modifiqué el IEEE.
  * Asistí a las reuniones.
  * Edité la wiki.
+ * Realizo casos de prueba.
+ *Asigno milestones a issues.
 
  # Sprint 2
   Fecha Inicio = //2023 -  Fecha de Fin = //2023
