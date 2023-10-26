@@ -1,11 +1,13 @@
-# # Sprint 2 - TESTING: 
+# Sprint 2 - TESTING: 
 1 - un video donde muestren de manera rápida (1 minuto) como aplicaron Accesibilidad en su proyecto 
 2 - Automatizar con Selenium IDE el siguiente material publicado Material 3 de estudio obligatorio Eje Temático N° 1 (Archivo .side)
 
-## ## Archivo Selenium IDE. Video solicitado - 
+## Archivo Selenium IDE. Video solicitado:
 
-# #Sprint 1 - TESTING: 
-## ## Casos de prueba
+
+
+# Sprint 1 - TESTING: 
+## Casos de prueba
 * Planificar 3 casos de prueba para la app a desarrollar en el proyecto, de acuerdo a lo sugerido en Documento con Pautas para desarrollo del proyecto.
 
 Se plantea la siguiente estructura de tabla en código Marckdown para realizar el registro de los 3 casos de prueba
