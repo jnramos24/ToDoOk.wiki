@@ -22,3 +22,11 @@
 
  # Sprint 2
   Fecha Inicio = 01/10/2023 -  Fecha de Fin = 27/10/2023
+
+  * Participo de las reuniones grupales  
+  * Participo en completar registro en Wiki
+  * Colabora en la tarea de Editar Perfil con código para cargar imagen a perfil usando la cámara
+  * 
+  * 
+  * 
+  * 
