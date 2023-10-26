@@ -1,6 +1,6 @@
 # Sprint 2 - TESTING: 
-1 - un video donde muestren de manera rápida (1 minuto) como aplicaron Accesibilidad en su proyecto 
-2 - Automatizar con Selenium IDE el siguiente material publicado Material 3 de estudio obligatorio Eje Temático N° 1 (Archivo .side)
+### 1 - un video donde muestren de manera rápida (1 minuto) como aplicaron Accesibilidad en su proyecto 
+### 2 - Automatizar con Selenium IDE el siguiente material publicado Material 3 de estudio obligatorio Eje Temático N° 1 (Archivo .side)
 
 ## Archivo Selenium IDE. Video solicitado:
 
