@@ -15,12 +15,20 @@
 
  * Cree rama Profile_dani para comenzar a trabajar en la activity.
  * Realicé el perfil de la aplicación.
- * Realicè la navegabilidad del perfil.
+ * Realicé la navegabilidad del perfil.
  * Modifiqué el IEEE.
  * Asistí a las reuniones.
  * Edité la wiki.
  * Realizo casos de prueba.
- *Asigno milestones a issues.
+ * Asigno milestones a issues.
 
  # Sprint 2
   Fecha Inicio = //2023 -  Fecha de Fin = //2023
+
+ * Creo rama perfil_dani para realizar modificaciones.
+ * Realizo el registro de usuario en base de datos.
+ * Asigno milestones a issues.
+ * Actualizo el IEEE.
+ * Edité la wiki.
+ * Asistí a las reuniones.
+ * Modifico perfil para que se pueda ver accesibilidad.
