@@ -32,3 +32,5 @@
  * Edité la wiki.
  * Asistí a las reuniones.
  * Modifico perfil para que se pueda ver accesibilidad.
+ * Cierro Issues completas.
+ * Modifico la documentación para cumplir con lo solicitado.
