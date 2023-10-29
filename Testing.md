@@ -5,7 +5,7 @@
 
 ## 2 - Automatizar con Selenium IDE el siguiente material publicado Material 3 de estudio obligatorio Eje Temático N° 1 (Archivo .side)
 
-
+[Automatización Selenium en documentación de nuestro proyecto](https://github.com/jnramos24/ToDoOk/blob/main/documentacion/TESTING%20-%20grupo%2032%20ToDoOk%20.side)
 
 # Sprint 1 - TESTING: 
 
