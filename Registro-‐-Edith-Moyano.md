@@ -25,8 +25,8 @@
 
   * Participo de las reuniones grupales  
   * Participo en completar registro en Wiki
-  * Colaboro en la tarea de Editar Perfil con código para cargar imagen a perfil usando la cámara.
-  * Realizo la personalización de ícono de la App
   * Participo con el grupo en la busqueda de material/tutoriales para ir desarrollando las funcionalidades necesarias para la App
-  * 
+  * Realizo la personalización de ícono de la App
+  * Colaboro en la tarea de Editar Perfil con código para cargar imagen a perfil usando la cámara.
+  
   
