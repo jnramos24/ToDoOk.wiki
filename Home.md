@@ -25,7 +25,7 @@ Aplicación Móvil para organización de tareas, ToDo Ok
   Planificación de casos de prueba para la app a desarrollar en el proyecto:
   - [Casos de prueba](https://github.com/jnramos24/ToDoOk/wiki/Testing#casos-de-prueba)
   - [Automatizar con Selenium IDE](https://github.com/jnramos24/ToDoOk/wiki/Testing#2---automatizar-con-selenium-ide-el-siguiente-material-publicado-material-3-de-estudio-obligatorio-eje-tem%C3%A1tico-n-1-archivo-side)
- - [Accesibilidad de la App]()
+ - [Accesibilidad de la App](https://github.com/jnramos24/ToDoOk/wiki/Testing#1---un-video-donde-muestren-de-manera-r%C3%A1pida-1-minuto-como-aplicaron-accesibilidad-en-su-proyecto)
 
 
 ## Videos
