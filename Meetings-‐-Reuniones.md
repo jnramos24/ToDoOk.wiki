@@ -85,7 +85,16 @@ Durante la semana del 28/08/2023 al 06/092023 se mantuvo diálogo constante entr
 # Meet 10 :  Miércoles 18/10/2023, 18 pm.  a través de Meet
 
  - Se hace lectura general de lo solicitado en Sprint 2, y se va listando lo que aún tenemos pendiente de realizar
- - 
- - 
+ - Se revisan los avances que se tiene en las tareas asignadas y se coordina para llevar el código de estas pruebas realizadas en ramas locales al código de proyecto, para ir trabajando por turnos en Android Studio.-
+ - Se mantiene la comunicaciòn de grupo a través de WhastApp 
+
+# Meet 11 :  Domingo 29/10/2023, 11 pm.  a través de Meet. 
+
+ - Se hace una revisión general del proyecto
+ - Se hace revisión de los puntos que nos quedaron sin poder implementar como funcionalidad en la App, deuda técnica.
+ - Se hace el video grupal
+ - Se hace el merge a rama main
+
+  
 
 
