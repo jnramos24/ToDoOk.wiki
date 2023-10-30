@@ -35,4 +35,4 @@
  * Cierro Issues completas.
  * Modifico la documentación para cumplir con lo solicitado.
  * Creo la función modificar perfil que nos redirige a otra pantalla para poder cambiar los datos ya cargados.
- * ACLARACIóN: realizo commit desde dos computadoras distintas ya que tuve problemas técnicos y aparecen dos usuarios uno es Daniela y el otro Dani22.
+ * ACLARACIÓN: realizo commits desde dos computadoras distintas ya que tuve problemas técnicos y aparecen dos usuarios uno es Daniela y el otro DaniBarrios22.
