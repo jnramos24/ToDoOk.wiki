@@ -8,6 +8,6 @@
 
 # Accesibilidad - implementación
 
-- [Ver Video](https://drive.google.com/drive/folders/1-fRmZHL6lH7h8UgmGlNTOgZfAp7K-kd-)
+- [Ver Video Accesibilidad](https://drive.google.com/drive/folders/1-fRmZHL6lH7h8UgmGlNTOgZfAp7K-kd-)
 
 
