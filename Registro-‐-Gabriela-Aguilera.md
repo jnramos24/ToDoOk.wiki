@@ -19,6 +19,6 @@
  # Sprint 2
   Fecha Inicio = //2023 -  Fecha de Fin = //2023
 
-  *
+  *Implementación normas accesibilidad web
   * 
   *
