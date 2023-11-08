@@ -21,6 +21,8 @@ Aplicación Móvil para organización de tareas, ToDo Ok
 
  - [Maquetación en Figma App ToDoOk ](https://www.figma.com/file/RoGpldi4F5mQyHkUdaHPF5/ToDoOkAPP?type=design&node-id=0-1&mode=design)
 
+-----------------------------------------------------------------------------------
+
 ## Testing 
   Planificación de casos de prueba para la app a desarrollar en el proyecto:
   - [Casos de prueba](https://github.com/jnramos24/ToDoOk/wiki/Testing#casos-de-prueba)
@@ -31,6 +33,7 @@ Aplicación Móvil para organización de tareas, ToDo Ok
   Accesibilidad:
  - [Accesibilidad de la App](https://github.com/jnramos24/ToDoOk/wiki/Testing#1---un-video-donde-muestren-de-manera-r%C3%A1pida-1-minuto-como-aplicaron-accesibilidad-en-su-proyecto)
 
+-----------------------------------------------------------------------------------
 
 ## Videos
   Videos realizados para las evidencias de cada sprint
@@ -47,6 +50,7 @@ Estudiantes TSDWAD de ISPC
  - [Ver miembros de equipo](https://github.com/jnramos24/Ispc_Project/wiki/Miembros-de-Equipo)
 
 -----------------------------------------------------------------------------------
+
 ## Archivo ZIP de la app
 [ToDoOk-main.zip](https://github.com/jnramos24/ToDoOk/files/13302199/ToDoOk-main.zip)
 
