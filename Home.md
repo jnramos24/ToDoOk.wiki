@@ -40,11 +40,14 @@ Aplicación Móvil para organización de tareas, ToDo Ok
   - [Meeting realizadas](https://github.com/jnramos24/ToDoOk/wiki/Meetings-‐-Reuniones)
 
 
+-----------------------------------------------------------------------------------
  
-
 ## Miembros del equipo ✒️
 Estudiantes TSDWAD de ISPC
  - [Ver miembros de equipo](https://github.com/jnramos24/Ispc_Project/wiki/Miembros-de-Equipo)
 
 -----------------------------------------------------------------------------------
+## Archivo ZIP de la app
+[ToDoOk-main.zip](https://github.com/jnramos24/ToDoOk/files/13302199/ToDoOk-main.zip)
 
+-----------------------------------------------------------------------------------
