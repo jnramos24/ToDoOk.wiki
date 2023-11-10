@@ -95,6 +95,21 @@ Durante la semana del 28/08/2023 al 06/092023 se mantuvo diálogo constante entr
  - Se hace el video grupal
  - Se hace el merge a rama main
 
+
+-----------------------------------------------------------------------------------
+
+## Mejoras en la App
+
+Se informa que rama "dev" está siendo actualizada con mejoras que estamos realizando en el Proyecto, mientras se aguarda la corrección de rama Main, entregada en fecha de cierre de Sprint 2. 
+
+Continuamos en comunicación y trabajando con el equipo de Proyecto.
+
+Quedamos a disposición para que se nos de aviso y autorice a realizar el merge a Rama Main para cuando sea corregido nuestro proyecto.
+
+Usuario Registrado para la App en versión en rama "dev": Usuario: user@gmailcom   Contraseña: 12345u.
+
+-----------------------------------------------------------------------------------
+
   
 
 
