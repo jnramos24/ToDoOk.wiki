@@ -55,3 +55,13 @@ Estudiantes TSDWAD de ISPC
 [ToDoOk-main.zip](https://github.com/jnramos24/ToDoOk/files/13302199/ToDoOk-main.zip)
 
 -----------------------------------------------------------------------------------
+
+## Mejoras en la App:
+
+Se informa que rama "dev" está siendo actualizada con mejoras que estamos realizando en el Proyecto, mientras se aguarda la corrección de rama Main, entregada en fecha de cierre de Sprint 2. 
+
+Quedamos a disposición para que se nos de aviso y autorice a realizar el merge a Rama Main para cuando sea corregido nuestro proyecto.
+
+Usuario Registrado para la App en versión en rama "dev": Usuario: user@gmailcom   Contraseña: 12345u.
+
+-----------------------------------------------------------------------------------
