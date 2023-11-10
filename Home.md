@@ -56,7 +56,7 @@ Estudiantes TSDWAD de ISPC
 
 -----------------------------------------------------------------------------------
 
-## Mejoras en la App:
+## Mejoras en la App
 
 Se informa que rama "dev" está siendo actualizada con mejoras que estamos realizando en el Proyecto, mientras se aguarda la corrección de rama Main, entregada en fecha de cierre de Sprint 2. 
 
