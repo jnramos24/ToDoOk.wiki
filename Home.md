@@ -62,6 +62,6 @@ Se informa que rama "dev" está siendo actualizada con mejoras que estamos reali
 
 Quedamos a disposición para que se nos de aviso y autorice a realizar el merge a Rama Main para cuando sea corregido nuestro proyecto.
 
-Usuario Registrado para la App en versión en rama "dev": Usuario: user@gmailcom   Contraseña: 12345u.
+Usuario Registrado para la App en versión en rama "dev": Usuario: user@gmail.com   Contraseña: 12345u.
 
 -----------------------------------------------------------------------------------
