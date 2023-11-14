@@ -106,7 +106,7 @@ Continuamos en comunicación y trabajando con el equipo de Proyecto.
 
 Quedamos a disposición para que se nos de aviso y autorice a realizar el merge a Rama Main para cuando sea corregido nuestro proyecto.
 
-Usuario Registrado para la App en versión en rama "dev": Usuario: user@gmailcom   Contraseña: 12345u.
+Usuario Registrado para la App en versión en rama "dev": Usuario: user@gmail.com   Contraseña: 12345u.
 
 -----------------------------------------------------------------------------------
 
