@@ -52,7 +52,7 @@ Estudiantes TSDWAD de ISPC
 -----------------------------------------------------------------------------------
 
 ## Archivo ZIP de la app
-#Primera versión presentada
+* Primera versión presentada 
 [ToDoOk-main.zip](https://github.com/jnramos24/ToDoOk/files/13302199/ToDoOk-main.zip)
 
 -----------------------------------------------------------------------------------
